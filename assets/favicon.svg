@@ -3,7 +3,7 @@
 <g stroke="#fff" stroke-width="6" fill="none">
   <path d="M 13 44 l 15 -27 l 15 27 M 18 34 h 20"/>
   <path d="M 56 14 l 30 30 M 56 44 l 30 -30"/>
-  <path d="M 12 60 h 32"/>
+  <path d="M 11 60 h 34"/>
   <path d="M 28 57 v 30" stroke-width="6.5"/>
   <path d="M 59 57 v 30" stroke-width="6.5"/>
   <path d="M 86 58 l -23 14 l 23 14"/>
